@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#101c3a" />
+    <title>VIGIZ — School Intelligence</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="loading" id="page-loading">
+      <div class="brand-mark">V</div>
+      <p>Preparing VIGIZ…</p>
+    </div>
+
+    <div class="auth-wrap" id="auth-wrap" hidden>
+      <div class="auth-card">
+        <div class="brand">
+          <div class="brand-mark">V</div>
+          <div>
+            <b>VIGIZ</b>
+            <small>SCHOOL INTELLIGENCE</small>
+          </div>
+        </div>
+        <h1>
+          <span data-mode="login">Welcome back</span>
+          <span data-mode="signup" hidden>Create your account</span>
+        </h1>
+        <p class="muted">Sign in to your school's performance workspace.</p>
+        <form id="auth-form">
+          <label>Email address</label>
+          <input type="email" name="email" required placeholder="you@school.ac.ke" />
+          <label>Password</label>
+          <input type="password" name="password" required minlength="6" placeholder="At least 6 characters" />
+          <div class="error" id="auth-error" hidden></div>
+          <button class="primary full">
+            <span data-mode="login">Sign in</span>
+            <span data-mode="signup" hidden>Create account</span>
+          </button>
+        </form>
+        <p class="switch-auth">
+          <span data-mode="login">New to VIGIZ? <button type="button" id="auth-toggle">Create an account</button></span>
+          <span data-mode="signup" hidden>Already registered? <button type="button" id="auth-toggle-back">Sign in</button></span>
+        </p>
+      </div>
+      <div class="auth-side">
+        <div class="orb orb1"></div>
+        <div class="orb orb2"></div>
+        <div class="side-content">
+          <span class="eyebrow">SEE THE BIGGER PICTURE</span>
+          <h2>
+            Every learner.<br />
+            Every insight.<br />
+            <em>One clear view.</em>
+          </h2>
+          <p>Bring student performance, attendance and school operations together in one place.</p>
+          <div class="side-foot"><svg xmlns="http://www.w3.org/2000/svg" class="lucide" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"></path><path d="m9 12 2 2 4-4"></path></svg> Secure school data, built around your community</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Third-party libraries from CDN (pinned versions) -->
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.120.0/dist/umd/supabase.js"></script>
+
+    <script src="js/config.js"></script>
+    <script src="js/supabase.js"></script>
+    <script src="js/auth.js"></script>
+  </body>
+</html>
